@@ -1,11 +1,14 @@
 {
     "mcpServers": {
-        "prompts": {
+        "prompt-agent": {
             "command": "python",
             "args": [
                 "c:/Users/crisq/Documents/PromptAgent/mcp_server.py"
             ],
-            "env": {},
+            "cwd": "c:/Users/crisq/Documents/PromptAgent",
+            "env": {
+                "PYTHONPATH": "c:/Users/crisq/Documents/PromptAgent"
+            },
             "disabled": false,
             "alwaysAllow": []
         }
